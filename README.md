@@ -18,9 +18,13 @@ B.Tech Information Technology student at K. Ramakrishnan College of Engineering,
 - **IoT:** ESP8266 / ESP32, Blynk, sensor interfacing
 - **Tools:** Git and GitHub, Figma
 
-## Certifications
+## Experience
 
-AWS Certified AI Practitioner · MongoDB AI Fundamentals · Microsoft Azure Cloud Services · Google Cybersecurity Professional Certificate
+**Software Engineer Intern**, Sparktan Technologies, Bengaluru (November 2026 to March 2027)
+
+## Certifications and Courses
+
+AWS Certified AI Practitioner · MongoDB and AI Fundamentals · Introduction to Microsoft Azure Cloud Services (Coursera) · Foundations of Cybersecurity (Google, Coursera)
 
 ## Hackathons
 
