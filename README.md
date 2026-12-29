@@ -1,4 +1,4 @@
-# Merlin Christina Sahayaraj
+# Merlin Christina S
 
 B.Tech Information Technology student at K. Ramakrishnan College of Engineering, Tiruchirappalli. I build AI, security-monitoring and IoT projects, and I lead teams in hackathons.
 
